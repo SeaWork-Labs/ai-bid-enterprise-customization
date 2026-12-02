@@ -1,0 +1,23 @@
+version: 1.0.0
+display_name: AI标书系统企业定制版
+display_name_en: AI Bid System Enterprise Custom Edition
+short_description: 结合企业资料辅助找标、拆标、写标、查标
+description: 围绕企业资料和定制要求，辅助找标、拆标、写标、查标及整理定制需求；系统开发和交付须另行确认。
+default_prompt: 使用 $ai-bid-enterprise-customization 根据企业资料协助找标、拆标、写标、查标，并整理待确认的定制需求。
+examples_zh:
+- 根据我们企业的业务、地区和资质材料，查找近期招标商机，保留原文及待核验事项。
+- 结合企业现有资料解读招标文件，逐条梳理评分点、资质缺口和废标风险。
+- 根据企业模板和招标要求起草技术标与商务标，审核遗漏并整理尚待确认的定制需求。
+examples_en:
+- Find recent tender opportunities using our business, regions and qualifications,
+  retaining sources and items to verify.
+- Analyze the tender against our company materials, identifying scoring criteria,
+  qualification gaps and disqualification risks.
+- Draft and review technical and commercial bids using our templates and requirements,
+  and list customization needs to confirm.
+interface:
+  display_name: AI标书系统企业定制版
+  short_description: 结合企业资料辅助找标、拆标、写标、查标
+  default_prompt: 使用 $ai-bid-enterprise-customization 根据企业资料协助找标、拆标、写标、查标，并整理待确认的定制需求。
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
